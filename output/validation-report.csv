@@ -1,0 +1,4 @@
+test_id,test_case,input,expected_result,actual_result,status,evidence
+TC-01,Normal Input,Original retail sales dataset,"483 clean records, 17 quarantined, 25 duplicates removed","483 clean records, 17 quarantined, 25 duplicates removed",PASS,output/validation-evidence.txt
+TC-02,Empty Input,CSV with headers and zero records,"0 clean records, 0 quarantined, 0 sales","0 clean records, 0 quarantined, 0 sales",PASS,output/validation-evidence.txt
+TC-03,Constraint Violation,6 sample transaction records,"3 clean records, 2 quarantined, 1 duplicate removed, 500 sales","3 clean records, 2 quarantined, 1 duplicate removed, 500.0 sales",PASS,output/validation-evidence.txt

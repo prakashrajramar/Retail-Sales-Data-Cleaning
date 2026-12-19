@@ -1,0 +1,11 @@
+metric,value
+Original records,525
+Exact duplicates removed,25
+Invalid dates quarantined,10
+Missing prices quarantined,7
+Total quarantined records,17
+Final cleaned records,483
+Returned records,39
+Non-returned records,444
+Total sales amount,699180.0
+Reconciliation status,PASS
